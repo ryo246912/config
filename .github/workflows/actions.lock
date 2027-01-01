@@ -6,3 +6,4 @@ workflows:
     '.github/workflows/actions-lock.yml': []
     '.github/workflows/auto-author-assign.yaml': []
     '.github/workflows/lint.yaml': []
+    '.github/workflows/pullfrog.yml': []

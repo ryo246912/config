@@ -26,7 +26,10 @@ description = "Run other formatter"
 
 [tasks.fix-action]
 description = "Run fix actions files"
-run         = ["pinact run", "disable-checkout-persist-credentials"]
+run = [
+    "gh-actions-lock --no-interactive",
+    "disable-checkout-persist-credentials",
+]
 
 # json
 [tasks.lint-json]
@@ -78,12 +81,13 @@ hide        = true
 run         = "ghalint run"
 
 [tools]
-actionlint                     = "1.7.12"
-"aqua:suzuki-shunsuke/ghalint" = "1.5.6"
-golangci-lint                  = "2.12.2"
-node                           = "20.20.2"
-"npm:@taplo/cli"               = "0.7.0"
-"npm:prettier"                 = "3.9.5"
-"pipx:zizmor"                  = "1.26.1"
-python                         = "3.14.6"
-terraform                      = "1.15.8"
+actionlint                      = "1.7.12"
+"aqua:suzuki-shunsuke/ghalint"  = "1.6.0"
+"github:github/gh-actions-lock" = { version = "0.5.1", bin = "gh-actions-lock", format = "raw" }
+golangci-lint                   = "2.12.2"
+node                            = "20.20.2"
+"npm:@taplo/cli"                = "0.7.0"
+"npm:prettier"                  = "3.9.5"
+"pipx:zizmor"                   = "1.33.1"
+python                          = "3.14.6"
+terraform                       = "1.15.8"

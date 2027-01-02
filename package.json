@@ -2,8 +2,11 @@
   "name": "config",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "index.js",
   "scripts": {
     "dev": "vite",
     "fix": "pnpm fix:prettier",
@@ -17,9 +20,6 @@
     "test": "vitest",
     "typecheck-vue": "vue-tsc -b"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
     "@eslint/js": "^9.19.0",
     "@taplo/cli": "^0.7.0",
